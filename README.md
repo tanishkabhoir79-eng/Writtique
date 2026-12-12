@@ -54,3 +54,21 @@ The app uses five SQLite tables: `users`, `posts`, `comments`, `subscriptions` a
 
 - The secret key in `app.py` is a placeholder. Change it before deploying the app anywhere public.
 - The app runs with `debug=True`, which is fine for local use but should be turned off in a real deployment.
+
+## Folder Structure
+
+static->
+style.css
+
+templates->
+home.html
+leaderboard.html
+login.html
+profile.html
+signup.html
+subscriptions.html
+write.html
+
+app.py
+desktop.ini
+users.db
